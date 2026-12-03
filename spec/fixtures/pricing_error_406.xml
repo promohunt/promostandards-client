@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"><soap:Body><ns2:GetConfigurationAndPricingResponse xmlns:ns2="http://www.promostandards.org/WSDL/PricingAndConfiguration/1.0.0/" xmlns="http://www.promostandards.org/WSDL/PricingAndConfiguration/1.0.0/SharedObjects/"><ns2:ErrorMessage><code>406</code><description>Decorated pricing not supported</description></ns2:ErrorMessage></ns2:GetConfigurationAndPricingResponse></soap:Body></soap:Envelope>

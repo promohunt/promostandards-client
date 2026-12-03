@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <soap:Body>
+    <ns2:GetProductResponse xmlns:ns2="http://www.promostandards.org/WSDL/ProductDataService/2.0.0/" xmlns="http://www.promostandards.org/WSDL/ProductDataService/2.0.0/SharedObjects/">
+      <ns2:Product>
+        <productId>00123</productId>
+        <productName>Heavy Cotton&#8482; Tee &amp; More</productName>
+        <LocationDecorationArray>
+          <LocationDecoration>
+            <locationName>Front</locationName>
+            <maxImprintColors>6</maxImprintColors>
+            <decorationName>Screen Print</decorationName>
+            <locationDecorationComboDefault>true</locationDecorationComboDefault>
+            <priceIncludes>false</priceIncludes>
+          </LocationDecoration>
+        </LocationDecorationArray>
+        <description>5.3 oz., 100% cotton</description>
+        <description><![CDATA[Seamless <b>double-needle</b> 7/8" collar & more]]></description>
+        <description>   leading and trailing spaces   </description>
+        <priceExpiresDate>2026-12-31T00:00:00</priceExpiresDate>
+        <ProductMarketingPointArray>
+          <ProductMarketingPoint>
+            <pointType>Feature</pointType>
+            <pointCopy>Tear away label</pointCopy>
+          </ProductMarketingPoint>
+        </ProductMarketingPointArray>
+        <ProductKeywordArray>
+          <ProductKeyword><keyword>tee</keyword></ProductKeyword>
+          <ProductKeyword><keyword>t-shirt</keyword></ProductKeyword>
+        </ProductKeywordArray>
+        <productBrand>Gildan</productBrand>
+        <export>true</export>
+        <ProductCategoryArray>
+          <ProductCategory>
+            <category>T-Shirts</category>
+            <subCategory>Short Sleeve</subCategory>
+          </ProductCategory>
+        </ProductCategoryArray>
+        <primaryImageUrl>https://cdn.example.com/images/5000_front.jpg?v=2&amp;size=large</primaryImageUrl>
+        <complianceInfoAvailable>false</complianceInfoAvailable>
+        <unspscCommodityCode>53103000</unspscCommodityCode>
+        <imprintSize/>
+        <defaultSetUpCharge xsi:nil="true"/>
+        <defaultRunCharge></defaultRunCharge>
+        <lastChangeDate>2025-07-09T10:17:34.290-05:00</lastChangeDate>
+        <creationDate>2019-01-02T03:04:05Z</creationDate>
+        <endDate>2030-01-01</endDate>
+        <effectiveDate>2024-01-15T00:00:00.000</effectiveDate>
+        <isCaution>false</isCaution>
+        <isCloseout>FALSE</isCloseout>
+        <lineName>Heavy Cotton</lineName>
+        <ProductPartArray>
+          <ProductPart>
+            <partId>0001234</partId>
+            <description>White / S</description>
+            <countryOfOrigin>HN</countryOfOrigin>
+            <ColorArray>
+              <Color>
+                <standardColorName>White</standardColorName>
+                <hex>FFFFFF</hex>
+                <approximatePms>000000</approximatePms>
+                <colorName>White</colorName>
+              </Color>
+            </ColorArray>
+            <primaryMaterial>Cotton</primaryMaterial>
+            <ApparelSize>
+              <apparelStyle>Unisex</apparelStyle>
+              <labelSize>S</labelSize>
+              <customSize>08</customSize>
+            </ApparelSize>
+            <Dimension>
+              <dimensionUom>IN</dimensionUom>
+              <depth>1.50</depth>
+              <height>10</height>
+              <width>08.0</width>
+              <weightUom>OZ</weightUom>
+              <weight>5.30</weight>
+            </Dimension>
+            <leadTime>3</leadTime>
+            <unspsc>53103000</unspsc>
+            <gtin>00012345678905</gtin>
+            <isRushService>false</isRushService>
+            <ProductPackagingArray>
+              <ProductPackaging>
+                <default>true</default>
+                <packageType>Case</packageType>
+                <description>72 per case</description>
+                <quantity>72</quantity>
+                <dimensionUom>IN</dimensionUom>
+                <depth>12.00</depth>
+                <height>12.00</height>
+                <width>24.00</width>
+                <weightUom>LB</weightUom>
+                <weight>25.5</weight>
+              </ProductPackaging>
+            </ProductPackagingArray>
+            <ShippingPackageArray>
+              <ShippingPackage>
+                <packageType>Box</packageType>
+                <quantity>72.0</quantity>
+                <dimensionUom>IN</dimensionUom>
+                <depth>12</depth>
+                <height>12</height>
+                <width>24</width>
+                <weightUom>LB</weightUom>
+                <weight>25.5</weight>
+              </ShippingPackage>
+            </ShippingPackageArray>
+            <endDate>2030-01-01T00:00:00</endDate>
+            <effectiveDate>2024-01-15T00:00:00</effectiveDate>
+            <isCloseout>false</isCloseout>
+            <isCaution>false</isCaution>
+            <isOnDemand>false</isOnDemand>
+            <isHazmat>false</isHazmat>
+            <nmfcCode>49880.3</nmfcCode>
+          </ProductPart>
+          <ProductPart>
+            <partId>1E5</partId>
+            <description>Café Noir — Größe XL ✓</description>
+            <ColorArray>
+              <Color><colorName>Black</colorName><hex>000000</hex></Color>
+              <Color><colorName>Noir</colorName><hex>0x1A</hex></Color>
+            </ColorArray>
+            <primaryMaterial/>
+            <ApparelSize>
+              <apparelStyle>Unisex</apparelStyle>
+              <labelSize>XL</labelSize>
+            </ApparelSize>
+            <gtin>12345678901234567890</gtin>
+            <isCloseout>true</isCloseout>
+            <nmfcCode>-0.5</nmfcCode>
+          </ProductPart>
+        </ProductPartArray>
+      </ns2:Product>
+    </ns2:GetProductResponse>
+  </soap:Body>
+</soap:Envelope>

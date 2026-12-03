@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"><soap:Body><ns2:GetProductResponse xmlns:ns2="http://www.promostandards.org/WSDL/ProductDataService/2.0.0/" xmlns="http://www.promostandards.org/WSDL/ProductDataService/2.0.0/SharedObjects/"><ns2:Product><productId>LAT1</productId><productName>Café Tee ®</productName><description>Latin-1 bytes</description></ns2:Product></ns2:GetProductResponse></soap:Body></soap:Envelope>
